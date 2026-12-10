@@ -27,8 +27,8 @@
 Wikipedia, offline maps, courses, an office suite and a private AI, on your own computer or USB stick. No internet required.
 </h2>
 <p align="center">
-  <img src="readme_images/offlined_demo.gif"
-     alt="Offlined in 20 seconds: reading Wikipedia offline, asking the local AI (it cites Wikipedia), offline maps with layers and the Universe in 3D"
+  <img src="readme_images/offlined_laptop.gif"
+     alt="Offlined in 20 seconds on a laptop: reading Wikipedia offline, asking the local AI (it cites Wikipedia), offline maps with layers and the Universe in 3D"
      style="width:98%; max-width:960px; height:auto;" />
 </p>
 <p align="center">
@@ -71,12 +71,6 @@ Wikipedia, offline maps, courses, an office suite and a private AI, on your own 
 **"Your files used to be yours. On your drive. Shared by you. No middlemen. We wanted that back, and it turns out we weren't alone."**
 
 ----------------------------------------------------------------------------------------
-
-<p align="center">
-  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim8gfk1916_B5teNVYzdGRPypiIl7j1K7JctY_nc9KS78hXmKcVSBhJLbGSNgVAXgSu4hMgHuyaXMTG7fjVKwQXtw6ytWWBhyphenhyphen5aaePp0-icnGIsGBpET-QDB9D4V2FeNuGaTMEV2ViYHF5YVVyRl_XwXoMgBok9RHW-XtOO-qpfsO9zGMDjhdQz2Wkk4o/s1600/computer_3.png"
-     alt="Screenshot UI"
-     style="width:98%; max-width:960px; border-radius:50px; height:auto; display:block; margin:0.6rem auto;" />
-</p>
 
 After the first download, everything runs locally — no cloud services, no telemetry, no analytics — and Offlined only connects to the internet when you choose to download something or read a wiki online.
 
