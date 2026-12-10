@@ -4,38 +4,6 @@
        style="vertical-align:middle; margin-right:10px;">
   Offlined
 </h1>
-<h2 align="center">
-Your knowledge, your files and your tools, on your own drive. No internet required.
-</h2>
-
-**The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the connection, the account or the service goes away, so does everything you rely on. **Offlined puts all of it on your own computer or USB drive, and it keeps working with no internet.**
-
-- 📖 **Wikipedia and courses offline**, with an AI tutor (Michael Knowledge) that answers from the articles and cites them.
-- 🤖 **A private AI chat** that runs on your computer: nothing you type ever leaves it.
-- 🏢 **A full office suite**: documents, spreadsheets, presentations, PDF editor, whiteboards and audio notes — opens and saves Word, Excel and PowerPoint files.
-- 🗺️ **Offline maps of the world**, plus flights and dives in 3D over them.
-- 🖼️ **Your photos, music, videos, books, mail, contacts and calendar**, imported from Google, Apple, Microsoft, WhatsApp and more.
-- 👨‍👩‍👧 **For the whole family**: a profile for each person, parental control, and no installation — it runs from a folder or a USB stick.
-
-### 🚀 Quick start (Windows 10/11)
-
-1. **Download** [Offlined.v4.0.0.Windows.x64.zip](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v4.0.0/Offlined.v4.0.0.Windows.x64.zip) and **extract it** anywhere — a folder, an external drive or a USB stick.
-2. **Open `Offlined.exe`.** Windows will warn you because the app isn't code-signed yet: click *More info → Run anyway*.
-3. **Click «Set up your Offlined»** on Home: in three steps it builds a download plan for your computer. Sample photos, music, video and mail are already there to try from the first minute.
-
-<br>
-<p align="center">
-  <img src="readme_images/creators_card.png"
-     alt="Screenshot UI"
-     style="width:max(98%, 400px); height:auto;" />
-</p>
-
-> *Leaving the cloud isn't a step back. It's a step forward. Your files. Your rules.*
-
-We depend on the internet more than we realise. Take back control with OFFLINED, no internet, no permissions, no middlemen. An ecosystem with Wikipedia, courses, an office suite, maps, seas and oceans, flights and dives in 3D, sky and stars, the universe in 3D, local AI, and your media files, designed for storing files, designed for studying, all connected, all under your control.
-
-**"Your files used to be yours. On your drive. Shared by you. No middlemen. We wanted that back, and it turns out we weren't alone."**
-<br>
 <p align="center">
   <a href="https://github.com/Aruvaro-Chulvi/Offlined/releases/latest">
     <img alt="release latest" src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/Offlined?style=flat&color=34A853&label=latest%20release&labelColor=1a1a1a&v=4">
@@ -47,20 +15,42 @@ We depend on the internet more than we realise. Take back control with OFFLINED,
     <img alt="license" src="https://img.shields.io/badge/license-Custom%20Non--Commercial-DDDDDD?style=flat&labelColor=1a1a1a&v=2">
   </a>
 </p>
+<h2 align="center">
+Your knowledge, your files and your tools, on your own drive. No internet required.
+</h2>
+<p align="center">
+  <img src="readme_images/creators_card.png"
+     alt="Álvaro C. Chulvi and Eric Uguet, creators of Offlined"
+     style="width:max(98%, 400px); height:auto;" />
+</p>
+<p align="center"><em>Leaving the cloud isn't a step back. It's a step forward. Your files. Your rules.</em></p>
+
+**The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the connection, the account or the service goes away, so does everything you rely on. **Offlined puts all of it on your own computer or USB drive, and it keeps working with no internet.**
+
+- 📖 **Wikipedia and courses offline**, with an AI tutor (Michael Knowledge) that answers from the articles and cites them.
+- 🤖 **A private AI chat** that runs on your computer: nothing you type ever leaves it.
+- 🏢 **A full office suite**: documents, spreadsheets, presentations, PDF editor, whiteboards and audio notes — opens and saves Word, Excel and PowerPoint files.
+- 🗺️ **Offline maps of the world**, plus flights and dives in 3D over them.
+- 🖼️ **Your photos, music, videos, books, mail, contacts and calendar**, imported from Google, Apple, Microsoft, WhatsApp and more.
+- 👨‍👩‍👧 **For the whole family**: a profile for each person, parental control, and no installation — it runs from a folder or a USB stick.
 
 🎉 **Offlined v4.0.0 is now available — a complete offline office, flights and dives in 3D, and a smarter AI.**
 
-> ⚠️ **Important notice about Offlined**
+### 🚀 Quick start (Windows 10/11)
+
+1. **Download** [Offlined.v4.0.0.Windows.x64.zip](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v4.0.0/Offlined.v4.0.0.Windows.x64.zip) and **extract it** anywhere — a folder, an external drive or a USB stick.
+2. **Open `Offlined.exe`.** Windows will warn you because the app isn't code-signed yet: click *More info → Run anyway*.
+3. **Click «Set up your Offlined»** on Home: in three steps it builds a download plan for your computer. Sample photos, music, video and mail are already there to try from the first minute.
+
+> 🛡️ **Antivirus:** because the app isn't code-signed yet, some antivirus programs may flag it as suspicious. If yours blocks it, you may need to allow Offlined or pause the antivirus while you open it.
 >
-> v4 comes after a full review of the interface in light and dark mode, translations in all 10 languages, and every fix reported by our testers so far. But for sure, more bugs will come... please report them!
->
-> ⚠️ **Security note:** since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.
->
-> 📦 **Download size note:** the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.
+> 📦 **Download size:** about 1 GB, because it includes sample images, a video, music, contacts and email so you have something to try from the first launch. You can delete all of it afterwards.
 >
 > 🔄 **Coming from v3?** Close v3 and copy your `Offlined Data` folder next to the new `Offlined.exe` **before opening v4 for the first time** (if you already opened it, close it and replace the new `Offlined Data` folder with yours — don't merge them). Your profiles, progress, album, chats and downloads carry over, and your Notes, Spreadsheet, Whiteboard and Audio notes addon files move automatically into the new Office apps. The folders inside each profile are reorganized automatically into `My files` and `App data`.
 >
-> 👉 [Download Offlined v4.0.0](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v4.0.0/Offlined.v4.0.0.Windows.x64.zip)
+> 🐞 v4 comes after a full review of the interface in light and dark mode, translations in all 10 languages, and every fix reported by our testers so far. But for sure, more bugs will come... please [report them](../../issues)!
+
+**"Your files used to be yours. On your drive. Shared by you. No middlemen. We wanted that back, and it turns out we weren't alone."**
 
 ----------------------------------------------------------------------------------------
 
@@ -70,20 +60,20 @@ We depend on the internet more than we realise. Take back control with OFFLINED,
      style="width:98%; max-width:960px; border-radius:50px; height:auto; display:block; margin:0.6rem auto;" />
 </p>
 
-### 🔹 OFFLINED (EN, ES, FR, PT, DE, IT, ZH, HI, AR, RU)
-
-After first download, all components operate locally, without cloud services, telemetry, privacy analytics, or external network calls.
+After the first download, everything runs locally — no cloud services, no telemetry, no analytics — and Offlined only connects to the internet when you choose to download something or read a wiki online.
 
 ---
 
 # 📑 Index
 
+- [🚀 Quick start](#-quick-start-windows-1011)
 - [✨ What's new in v4](#-whats-new-in-v4)
 - [🌐 Sister projects](#-sister-projects)
 - [✅ Requirements](#-requirements)
 - [🌍 Who is it for?](#-who-is-offlined-for)
 - [🙋 FAQ](#-faq)
-- [⚖️ License & Usage Summary](#%EF%B8%8F-license--usage-summary) 
+- [⚖️ License & Usage Summary](#%EF%B8%8F-license--usage-summary)
+- [🛡️ Legal Notice & Disclaimer](#%EF%B8%8F-legal-notice--disclaimer)
 - [🤝 Feedback & Support](#-feedback--support)
 - [📜 Licenses](#-licenses)
 
@@ -145,13 +135,16 @@ This project is designed to run **fully offline** on a modest CPU-only machine. 
 - **Disk:** from 8 to 200 GB depending on the **GGUF** model(s) you keep plus **Wikipedia ZIM** files and **pmtiles** files.
 - **GPU:** *Not required* (CPU-only). If you have an NVIDIA (CUDA) or Vulkan-capable GPU, Offlined uses it automatically for faster AI.
 
+### Languages
+English, Español, Français, Português, Deutsch, Italiano, 中文, हिन्दी, العربية, Русский — the whole app, its help and its guided tour.
+
 ### Operating Systems
 - **Windows 10/11 x64**
 - **Linux** (coming soon)
 
 ### Storage
 - **You can run it from a folder on your PC’s drive, from an external hard drive, or even from a USB stick.**
-- **WE RECOMMEND A EXTERNAL SSD DRIVE AS BIG AS YOU WANT, USB 3.2 HIGH SPEED.**
+- **We recommend a fast external SSD (USB 3.2), as big as you want.**
 <br><br>
 
 ---
