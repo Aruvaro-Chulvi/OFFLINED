@@ -4,15 +4,33 @@
        style="vertical-align:middle; margin-right:10px;">
   Offlined
 </h1>
+<h2 align="center">
+Your knowledge, your files and your tools, on your own drive. No internet required.
+</h2>
+
+**The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the connection, the account or the service goes away, so does everything you rely on. **Offlined puts all of it on your own computer or USB drive, and it keeps working with no internet.**
+
+- 📖 **Wikipedia and courses offline**, with an AI tutor (Michael Knowledge) that answers from the articles and cites them.
+- 🤖 **A private AI chat** that runs on your computer: nothing you type ever leaves it.
+- 🏢 **A full office suite**: documents, spreadsheets, presentations, PDF editor, whiteboards and audio notes — opens and saves Word, Excel and PowerPoint files.
+- 🗺️ **Offline maps of the world**, plus flights and dives in 3D over them.
+- 🖼️ **Your photos, music, videos, books, mail, contacts and calendar**, imported from Google, Apple, Microsoft, WhatsApp and more.
+- 👨‍👩‍👧 **For the whole family**: a profile for each person, parental control, and no installation — it runs from a folder or a USB stick.
+
+### 🚀 Quick start (Windows 10/11)
+
+1. **Download** [Offlined.v4.0.0.Windows.x64.zip](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v4.0.0/Offlined.v4.0.0.Windows.x64.zip) and **extract it** anywhere — a folder, an external drive or a USB stick.
+2. **Open `Offlined.exe`.** Windows will warn you because the app isn't code-signed yet: click *More info → Run anyway*.
+3. **Click «Set up your Offlined»** on Home: in three steps it builds a download plan for your computer. Sample photos, music, video and mail are already there to try from the first minute.
+
 <br>
 <p align="center">
   <img src="readme_images/creators_card.png"
      alt="Screenshot UI"
      style="width:max(98%, 400px); height:auto;" />
 </p>
-<h2 align="center">
-Leaving the cloud isn't a step back. It's a step forward.<br><br>Your files. Your rules. No internet required.<br><br>
-</h2>
+
+> *Leaving the cloud isn't a step back. It's a step forward. Your files. Your rules.*
 
 We depend on the internet more than we realise. Take back control with OFFLINED, no internet, no permissions, no middlemen. An ecosystem with Wikipedia, courses, an office suite, maps, seas and oceans, flights and dives in 3D, sky and stars, the universe in 3D, local AI, and your media files, designed for storing files, designed for studying, all connected, all under your control.
 
