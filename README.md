@@ -14,16 +14,34 @@
   <a href="https://github.com/Aruvaro-Chulvi/Offlined/blob/main/LICENSE.md">
     <img alt="license" src="https://img.shields.io/badge/license-Custom%20Non--Commercial-DDDDDD?style=flat&labelColor=1a1a1a&v=2">
   </a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases">
+    <img alt="downloads" src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?style=flat&color=DDDDDD&labelColor=1a1a1a">
+  </a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions">
+    <img alt="discussions" src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?style=flat&color=DDDDDD&labelColor=1a1a1a">
+  </a>
+  <img alt="platform" src="https://img.shields.io/badge/Windows%2010%2F11-x64-DDDDDD?style=flat&labelColor=1a1a1a">
+  <img alt="languages" src="https://img.shields.io/badge/languages-10-DDDDDD?style=flat&labelColor=1a1a1a">
 </p>
 <h2 align="center">
-Your knowledge, your files and your tools, on your own drive. No internet required.
+Wikipedia, offline maps, courses, an office suite and a private AI, on your own computer or USB stick. No internet required.
 </h2>
 <p align="center">
-  <img src="readme_images/creators_card.png"
-     alt="Álvaro C. Chulvi and Eric Uguet, creators of Offlined"
-     style="width:max(98%, 400px); height:auto;" />
+  <img src="readme_images/offlined_demo.gif"
+     alt="Offlined in 20 seconds: reading Wikipedia offline, asking the local AI (it cites Wikipedia), offline maps with layers and the Universe in 3D"
+     style="width:98%; max-width:960px; height:auto;" />
+</p>
+<p align="center">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"><b>⬇️ Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.offlined.org/"><b>🌐 Website</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><b>💬 Discussions</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/watch?v=pcQRRpMRHMI"><b>▶️ 3-minute video</b></a>
 </p>
 <p align="center"><em>Leaving the cloud isn't a step back. It's a step forward. Your files. Your rules.</em></p>
+<p align="center"><sub>⭐ If Offlined is useful to you, a star helps other people find it. Click <b>Watch → Custom → Releases</b> to hear about each new version.</sub></p>
 
 **The problem:** Wikipedia, maps, your documents, your photos and your AI live on other people's servers — when the connection, the account or the service goes away, so does everything you rely on. **Offlined puts all of it on your own computer or USB drive, and it keeps working with no internet.**
 
@@ -64,9 +82,32 @@ After the first download, everything runs locally — no cloud services, no tele
 
 ---
 
+# 🔍 How is Offlined different?
+
+Offlined stands on the shoulders of great projects. It reads the same ZIM files as [Kiwix](https://kiwix.org/), and its maps come from OpenStreetMap. What it adds is having everything together, in one app, for the whole family:
+
+| | **Offlined** | **Kiwix** | **Cloud apps** (online maps, docs, AI chats) |
+|---|---|---|---|
+| Wikipedia and other wikis with no internet | ✅ | ✅ | ❌ |
+| Offline maps of the world, with 3D flights | ✅ | ❌ | Partly (small saved areas) |
+| AI chat that runs on your computer and cites Wikipedia | ✅ | ❌ | ❌ (runs on their servers) |
+| Office suite (Word, Excel, PowerPoint, PDF) | ✅ | ❌ | ✅ (mostly online) |
+| School courses with exercises | ✅ | Partly (ZIM courses) | Varies |
+| Your photos, mail, contacts and calendar, imported from Google, Apple or Microsoft | ✅ | ❌ | ✅ (stored on their servers) |
+| Profiles and parental control | ✅ | ❌ | Varies |
+| Runs from a USB stick, no installation | ✅ | ✅ (portable version) | ❌ |
+| Account needed | No | No | Yes |
+| Platforms | Windows (Linux coming) | Windows, macOS, Linux, Android, iOS | Any, with internet |
+| Open source | No (free for personal use) | Yes | No |
+
+<sub>If you only need Wikipedia on your phone, Kiwix is a wonderful choice. Offlined is for when you want your whole digital life on your own drive.</sub>
+
+---
+
 # 📑 Index
 
 - [🚀 Quick start](#-quick-start-windows-1011)
+- [🔍 How is it different?](#-how-is-offlined-different)
 - [✨ What's new in v4](#-whats-new-in-v4)
 - [🌐 Sister projects](#-sister-projects)
 - [✅ Requirements](#-requirements)
@@ -74,6 +115,7 @@ After the first download, everything runs locally — no cloud services, no tele
 - [🙋 FAQ](#-faq)
 - [⚖️ License & Usage Summary](#%EF%B8%8F-license--usage-summary)
 - [🛡️ Legal Notice & Disclaimer](#%EF%B8%8F-legal-notice--disclaimer)
+- [👋 Who makes Offlined](#-who-makes-offlined)
 - [🤝 Feedback & Support](#-feedback--support)
 - [📜 Licenses](#-licenses)
 
@@ -307,17 +349,39 @@ Full text: [Legal Notice / Disclaimer](DISCLAIMER.md).
 
 ---
 
+# 👋 Who makes Offlined
+
+<p align="center">
+  <img src="readme_images/creators_card.png"
+     alt="Álvaro C. Chulvi and Eric Uguet, creators of Offlined"
+     style="width:max(98%, 400px); height:auto;" />
+</p>
+
+---
+
 # 🤝 Feedback & Support
 
 We welcome **issues** for bug reports, ideas, and translations (EN, ES, FR, PT, DE, IT, ZH, HI, AR, RU).
-The source code of Offlined is not public, so **pull requests are not accepted**.
+The source code of Offlined is not public, so **pull requests are not accepted** — but there are many other ways to take part (see below).
 
+- 💬 **[Discussions](../../discussions)**: ask a question, share how you use Offlined, or vote on what should come next.
 - Open an [Issue](../../issues) to:
   - Report a bug (include steps, logs, and OS).
   - Suggest a feature or UI copy improvement.
   - Propose translation fixes (EN, ES, FR, PT, DE, IT, ZH, HI, AR, RU).
 - Found a wrong link in a WikiTree? Use the [WikiTrees issue form](https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees/issues).
 - If you wish to contribute code, please **contact the maintainers first** for written approval.
+
+### 🙌 Other ways to take part
+
+Everything you make in the sister projects reaches every Offlined user in the next update:
+
+- 🏛️ **Model a monument** from the [wanted list](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D/blob/HEAD/WANTED.md) for Wiki Flight.
+- 🧭 **Write a guided tour** of your city or your favourite coast in [OfflinedTours](https://github.com/Aruvaro-Chulvi/OfflinedTours).
+- 🧩 **Build an addon** — a game or a small tool — with the [Addon SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons).
+- 🎓 **Share a course** in [WikiClassroom](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom).
+
+Look for issues labelled [`good first issue`](https://github.com/search?q=user%3AAruvaro-Chulvi+label%3A%22good+first+issue%22+state%3Aopen&type=issues) to get started.
 
 ---
 
