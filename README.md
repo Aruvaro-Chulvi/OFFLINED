@@ -5,15 +5,16 @@
   Offlined
 </h1>
 <p align="center">
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/releases/latest"><img alt="release latest" src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/Offlined?style=flat&color=34A853&label=latest%20release&labelColor=1a1a1a&v=4"></a>
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/issues"><img alt="issues" src="https://img.shields.io/github/issues/Aruvaro-Chulvi/Offlined?style=flat&color=4285F4&labelColor=1a1a1a&v=2"></a>
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/blob/main/LICENSE.md"><img alt="license" src="https://img.shields.io/badge/license-Custom%20Non--Commercial-DDDDDD?style=flat&labelColor=1a1a1a&v=2"></a>
-  <br>
-  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?style=flat&color=DDDDDD&labelColor=1a1a1a"></a>
-  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><img alt="discussions" src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?style=flat&color=DDDDDD&labelColor=1a1a1a"></a>
-  <br>
-  <img alt="platform" src="https://img.shields.io/badge/Windows%2010%2F11-x64-DDDDDD?style=flat&labelColor=1a1a1a">
-  <img alt="languages" src="https://img.shields.io/badge/languages-10-DDDDDD?style=flat&labelColor=1a1a1a">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"><img src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/OFFLINED?label=latest%20release&color=2ea44f" alt="latest release"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/issues"><img src="https://img.shields.io/github/issues/Aruvaro-Chulvi/OFFLINED?color=f0883e" alt="issues"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Custom%20Non--Commercial-8957e5" alt="license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases"><img src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?color=d73a49" alt="downloads"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><img src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?color=e3b341" alt="discussions"></a>
+  <img src="https://img.shields.io/badge/Windows%2010%2F11-x64-0078D6?logo=windows&logoColor=white" alt="Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/languages-10-1abc9c" alt="languages">
 </p>
 <h2 align="center">
 Wikipedia, offline maps, courses, an office suite and a private AI, on your own computer or USB stick. No internet required.
