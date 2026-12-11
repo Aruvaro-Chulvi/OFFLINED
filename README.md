@@ -5,21 +5,13 @@
   Offlined
 </h1>
 <p align="center">
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/releases/latest">
-    <img alt="release latest" src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/Offlined?style=flat&color=34A853&label=latest%20release&labelColor=1a1a1a&v=4">
-  </a>
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/issues">
-    <img alt="issues" src="https://img.shields.io/github/issues/Aruvaro-Chulvi/Offlined?style=flat&color=4285F4&labelColor=1a1a1a&v=2">
-  </a>
-  <a href="https://github.com/Aruvaro-Chulvi/Offlined/blob/main/LICENSE.md">
-    <img alt="license" src="https://img.shields.io/badge/license-Custom%20Non--Commercial-DDDDDD?style=flat&labelColor=1a1a1a&v=2">
-  </a>
-  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases">
-    <img alt="downloads" src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?style=flat&color=DDDDDD&labelColor=1a1a1a">
-  </a>
-  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions">
-    <img alt="discussions" src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?style=flat&color=DDDDDD&labelColor=1a1a1a">
-  </a>
+  <a href="https://github.com/Aruvaro-Chulvi/Offlined/releases/latest"><img alt="release latest" src="https://img.shields.io/github/v/release/Aruvaro-Chulvi/Offlined?style=flat&color=34A853&label=latest%20release&labelColor=1a1a1a&v=4"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/Offlined/issues"><img alt="issues" src="https://img.shields.io/github/issues/Aruvaro-Chulvi/Offlined?style=flat&color=4285F4&labelColor=1a1a1a&v=2"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/Offlined/blob/main/LICENSE.md"><img alt="license" src="https://img.shields.io/badge/license-Custom%20Non--Commercial-DDDDDD?style=flat&labelColor=1a1a1a&v=2"></a>
+  <br>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/Aruvaro-Chulvi/OFFLINED/total?style=flat&color=DDDDDD&labelColor=1a1a1a"></a>
+  <a href="https://github.com/Aruvaro-Chulvi/OFFLINED/discussions"><img alt="discussions" src="https://img.shields.io/github/discussions/Aruvaro-Chulvi/OFFLINED?style=flat&color=DDDDDD&labelColor=1a1a1a"></a>
+  <br>
   <img alt="platform" src="https://img.shields.io/badge/Windows%2010%2F11-x64-DDDDDD?style=flat&labelColor=1a1a1a">
   <img alt="languages" src="https://img.shields.io/badge/languages-10-DDDDDD?style=flat&labelColor=1a1a1a">
 </p>
