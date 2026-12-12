@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4DQ5H9znjaOFmhxOFxYZ-72feyrNThYo2N8bnNyAvAFqKklFz_y0xxssDE5vuFhMQCKQlpiQbakVnA6XE2zRR0uEIOnyHFhvQYm0Bt3FLEBxvxfqwfSgDapPuirisUnbeIY_98G4UXtyYE0bu204B2q5ZFky6iHFdJkPZ0irp5V80v0t-EMlZDPpfngs/s1600/offlined_favicon_01.png"
+  <img src="https://www.offlined.org/readme/offlined_favicon_01.png"
        width="32"
        style="vertical-align:middle; margin-right:10px;">
   Offlined
@@ -149,6 +149,8 @@ Parts of the Offlined ecosystem are published as their own projects, so anyone c
 | [**WikiClassroom**](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom) | The WikiAula courses (Spanish and English) as ZIM files, readable in Offlined or any Kiwix reader | CC BY-SA 4.0 |
 | [**OfflinedSeafloor**](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor) | Seafloor and relief packs built from GEBCO 2026 | CC BY-NC-SA 4.0 |
 | [**OfflinedSeaCharts**](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) | Nautical sea marks by country, from OpenStreetMap | ODbL 1.0 |
+
+Which part of the app each one feeds, what the licences mean in plain words and how to help with each: **[🧩 the Offlined ecosystem](https://www.offlined.org/en/ecosystem/)**.
 
 <br>
 
@@ -367,6 +369,10 @@ Everything you make in the sister projects reaches every Offlined user in the ne
 - 🧭 **Write a guided tour** of your city or your favourite coast in [OfflinedTours](https://github.com/Aruvaro-Chulvi/OfflinedTours).
 - 🧩 **Build an addon** — a game or a small tool — with the [Addon SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons).
 - 🎓 **Share a course** in [WikiClassroom](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom).
+- 🌊 **Report a wrong undersea feature** (name, depth or Wikipedia link) in [OfflinedSeafloor](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new/choose).
+- ⚓ **Fix a lighthouse or buoy** in [OpenStreetMap](https://www.openstreetmap.org/fixthemap): it reaches the nautical charts of [OfflinedSeaCharts](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) with the next release.
+
+All the repositories, what they feed and their licences on one page: **[offlined.org/en/ecosystem](https://www.offlined.org/en/ecosystem/)**.
 
 Look for issues labelled [`good first issue`](https://github.com/search?q=user%3AAruvaro-Chulvi+label%3A%22good+first+issue%22+state%3Aopen&type=issues) to get started.
 
